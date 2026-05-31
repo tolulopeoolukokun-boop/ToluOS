@@ -1,0 +1,4 @@
+[[redirects]]
+  from = "/"
+  to = "/tolu-ops.html"
+  status = 200

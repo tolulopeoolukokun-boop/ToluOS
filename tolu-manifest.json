@@ -1,0 +1,51 @@
+{
+  "name": "Tolu OS",
+  "short_name": "ToluOS",
+  "description": "Personal Operations System \u2014 Assets, Tasks, Campaign, AI Agent",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0b0d",
+  "theme_color": "#c9a84c",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "productivity",
+    "utilities"
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Vault",
+      "url": "./tolu-ops.html#vault",
+      "description": "Open Asset Vault"
+    },
+    {
+      "name": "Tasks",
+      "url": "./tolu-ops.html#tasks",
+      "description": "Open Tasks"
+    },
+    {
+      "name": "Campaign",
+      "url": "./tolu-ops.html#campaign",
+      "description": "Campaign HQ"
+    }
+  ],
+  "scope": "/",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ]
+}
